@@ -37,5 +37,5 @@ ___
 Run the following command:
 
 ```bash
-python train_eval.py --epochs 5 --batch-size 32
+python har-resnet-vit.py --epochs 5 --batch-size 32
 ```
