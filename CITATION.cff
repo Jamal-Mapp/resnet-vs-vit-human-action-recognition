@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "ResNet18 vs ViT-B/16 for Human Action Recognition"
+type: software
+authors:
+  - family-names: Mapp
+    given-names: Jamal
+license: MIT
+repository-code: "https://github.com/Jamal-Mapp/resnet-vs-vit-human-action-recognition"
+abstract: "Project repository comparing ResNet18 and ViT-B/16 on the Kaggle Human Action Recognition dataset."
