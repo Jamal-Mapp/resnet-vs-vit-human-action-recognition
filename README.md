@@ -18,7 +18,7 @@ The dataset contains images of human actions including:
 - Cycling
 - Sit Ups
 
-The script will automatically download and unzip the dataset if it is not present.
+The script will automatically download and unzip the dataset if it is not present. The download uses the Kaggle CLI, so Kaggle credentials must be configured first (`YOUR_KAGGLE_USERNAME` / `YOUR_KAGGLE_KEY` placeholders in `har-resnet-vit.py`).
 
 ___
 
@@ -79,4 +79,18 @@ Classification Report:
 |----------|-----------|--------|----------|---------|
 | Cycling  | 0.95      | 0.93   | 0.94     | 100     |
 | Jumping  | 0.90      | 0.91   | 0.91     | 100     |
-...  
+...
+
+> **Illustrative only.** The sample output above, including "Test Accuracy: 92.3%", is an example of the print format. It is not a recorded result: no training logs or result files are stored in this repository. Do not cite these numbers.
+
+---
+
+## Repository Contents
+
+| File | Description |
+|------|-------------|
+| `har-resnet-vit.py` | Script version (supports `--epochs` and `--batch-size`). |
+| `notebooks/har-resnet-vit.ipynb` | Notebook version. |
+| `requirements.txt`, `environment.yml` | Dependencies (not pinned). |
+| `CITATION.cff` | Citation metadata. |
+| `LICENSE` | MIT License. |
